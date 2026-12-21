@@ -1,0 +1,33 @@
+{
+ "n": 3716,
+ "name": "Time Zones & World Clock Date Offset Calculator",
+ "function": "adds days across time-zone days from a fixed start day-of-year: end day-of-year, years crossed, total hours and weeks",
+ "palette": "#60a5fa",
+ "layout": "dial",
+ "port": 37160,
+ "defaults": [
+  15.0,
+  14.0,
+  365.0,
+  24.0
+ ],
+ "result": [
+  29.0,
+  0.0,
+  336.0,
+  2.0
+ ],
+ "inputs": [
+  "Start day-of-year (fixed demo: 15 = Jan 15)",
+  "Days to add",
+  "Year length (365 or 366)",
+  "Hours per day"
+ ],
+ "outputs": [
+  "End day-of-year",
+  "Year boundaries crossed",
+  "Total hours added",
+  "Weeks added"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"44\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"8\"/><path d=\"M16 60 H104 M60 16 #60a5fa40 38 40 82 60 104 M60 16 #60a5fa80 38 80 82 60 104\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"5\"/></svg>"
+}
